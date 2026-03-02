@@ -3,70 +3,55 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pu'uL</title>
+    <meta
+      name="description"
+      content="Beranda portofolio Ahmad Hadid, mahasiswa TI yang membangun dunia melalui kode."
+    />
+    <title>Beranda</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body class="theme-beranda">
-    <header>
-      <nav>
-        <ul>
-          <li><a href="index.html" class="active">Beranda</a></li>
-          <li><a href="tentang.html">Tentang</a></li>
-          <li><a href="karya.html">Karya</a></li>
-          <li><a href="hobi.html">Hobi</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-        </ul>
-      </nav>
-    </header>
+    <!-- header akan dimuat secara dinamis -->
+    <div id="site-header"></div>
 
-    <section class="hero-elegant">
-      <div class="container-ui">
-        <div class="ui-corner top-left"></div>
-        <div class="ui-corner bottom-right"></div>
+    <main>
+      <section class="hero-elegant">
+        <div class="container-ui">
+          <div class="ui-corner top-left"></div>
+          <div class="ui-corner bottom-right"></div>
 
-        <div class="hero-wrapper">
-          <div class="hero-text">
-            <div class="status-bar">
-              <span class="dot"></span> MY PORTOFOLIO 2026
+          <div class="hero-wrapper">
+            <div class="hero-text">
+              <div class="status-bar">
+                <span class="dot"></span> MY PORTOFOLIO 2026
+              </div>
+              <h1 class="hero-title">
+                ADVENTURE <br />OF
+                <span class="name-highlight">Ahmad Hadid</span>
+              </h1>
+              <p class="hero-subtitle">
+                Membangun dunia melalui barisan kode. Selamat datang di
+                petualangan digital saya yang pertama.
+              </p>
+              <a href="tentang.html" class="btn-main">Mulai jelajah ➔</a>
             </div>
-            <h1 class="hero-title">
-              ADVENTURE <br />OF <span class="name-highlight">Ahmad Hadid</span>
-            </h1>
-            <p class="hero-subtitle">
-              Membangun dunia melalui barisan kode. Selamat datang di
-              petualangan digital saya yang pertama.
-            </p>
-            <a href="tentang.html" class="btn-main">MULAI JELAJAH ➔</a>
-          </div>
 
-          <div class="hero-avatar">
-            <div class="avatar-frame">
-              <img src="foto-profil.jpg" alt="Foto Profil Saya" />
+            <div class="hero-avatar">
+              <div class="avatar-frame">
+                <img
+                  src="foto-profil.jpg"
+                  alt="Foto Profil Ahmad Hadid"
+                  loading="lazy"
+                />
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <footer>
-      <div class="footer-paper">
-        <div class="footer-content">
-          <div class="footer-left">
-            <h3>MY PORTFOLIO</h3>
-            <p>Tugas Mata Kuliah Pemrograman Web 2026</p>
-          </div>
-          <div class="footer-right">
-            <div class="footer-socials">
-              <a href="https://instagram.com/am.diiid_">IG</a>
-              <a href="https://github.com/cudid-ezman">GH</a>
-              <a href="#">LI</a>
-            </div>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>&copy; 2026 Ahmad Hadid. Dibuat dengan ngegame dan Kopi.</p>
-        </div>
-      </div>
-    </footer>
+    <!-- footer dimasukkan di sini -->
+    <div id="site-footer"></div>
+    <script src="script.js"></script>
   </body>
 </html>

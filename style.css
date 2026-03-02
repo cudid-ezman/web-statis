@@ -1,9 +1,21 @@
+/* global variables for colors/fonts */
+:root {
+  --color-bg: #f5f5f5;
+  --color-text: #2c3e50;
+  --font-base: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --color-primary: #e67e22;
+  --color-secondary: #3498db;
+  --color-success: #2ecc71;
+  --color-danger: #e74c3c;
+  --color-accent: #9b59b6;
+}
+
 body {
   background-image: url("tekstur-kertas.jpg");
   background-repeat: repeat;
-  background-color: #f5f5f5;
-  color: #2c3e50;
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-base);
   margin: 0;
   overflow-x: hidden;
 }
@@ -55,6 +67,13 @@ nav ul li a.active {
 
 .container-ui {
   background: #fdf9ee;
+  position: relative;
+  width: 100%;
+  max-width: 1050px;
+  background: #ffffff;
+  padding: 60px;
+  margin: 0 auto;
+  transition: all 0.3s ease;
 }
 
 body.theme-beranda {
@@ -62,17 +81,17 @@ body.theme-beranda {
   background-blend-mode: multiply;
 }
 .theme-beranda .ui-corner {
-  border-color: #e67e22;
+  border-color: var(--color-primary);
 }
 .theme-beranda .name-highlight {
-  color: #e67e22;
+  color: var(--color-primary);
   border-bottom-color: #f1c40f;
 }
 
 .theme-beranda nav ul li a.active {
-  background: #e67e22;
+  background: var(--color-primary);
   color: white;
-  border-color: #e67e22;
+  border-color: var(--color-primary);
 }
 .theme-beranda .container-ui {
   border: 4px solid #3a342d;
@@ -83,17 +102,17 @@ body.theme-tentang {
   background-blend-mode: multiply;
 }
 .theme-tentang .ui-corner {
-  border-color: #3498db;
+  border-color: var(--color-secondary);
 }
 .theme-tentang .name-highlight {
-  color: #3498db;
+  color: var(--color-secondary);
   border-bottom-color: #2980b9;
 }
 
 .theme-tentang nav ul li a.active {
-  background: #3498db;
+  background: var(--color-secondary);
   color: white;
-  border-color: #3498db;
+  border-color: var(--color-secondary);
 }
 
 body.theme-karya {
@@ -101,17 +120,17 @@ body.theme-karya {
   background-blend-mode: multiply;
 }
 .theme-karya .ui-corner {
-  border-color: #2ecc71;
+  border-color: var(--color-success);
 }
 .theme-karya .name-highlight {
-  color: #2ecc71;
+  color: var(--color-success);
   border-bottom-color: #27ae60;
 }
 
 .theme-karya nav ul li a.active {
-  background: #2ecc71;
+  background: var(--color-success);
   color: white;
-  border-color: #2ecc71;
+  border-color: var(--color-success);
 }
 
 body.theme-hobi {
@@ -119,17 +138,17 @@ body.theme-hobi {
   background-blend-mode: multiply;
 }
 .theme-hobi .ui-corner {
-  border-color: #e74c3c;
+  border-color: var(--color-danger);
 }
 .theme-hobi .name-highlight {
-  color: #e74c3c;
+  color: var(--color-danger);
   border-bottom-color: #c0392b;
 }
 
 .theme-hobi nav ul li a.active {
-  background: #e74c3c;
+  background: var(--color-danger);
   color: white;
-  border-color: #e74c3c;
+  border-color: var(--color-danger);
 }
 
 body.theme-kontak {
@@ -137,17 +156,17 @@ body.theme-kontak {
   background-blend-mode: multiply;
 }
 .theme-kontak .ui-corner {
-  border-color: #9b59b6;
+  border-color: var(--color-accent);
 }
 .theme-kontak .name-highlight {
-  color: #9b59b6;
+  color: var(--color-accent);
   border-bottom-color: #8e44ad;
 }
 
 .theme-kontak nav ul li a.active {
-  background: #9b59b6;
+  background: var(--color-accent);
   color: white;
-  border-color: #9b59b6;
+  border-color: var(--color-accent);
 }
 
 .hero-elegant {
@@ -182,6 +201,18 @@ body.theme-kontak {
   right: -5px;
   border-left: none;
   border-top: none;
+}
+
+/* utility helpers */
+.text-center {
+  text-align: center !important;
+}
+.justify-center {
+  justify-content: center !important;
+}
+.no-decoration {
+  text-decoration: none;
+  color: inherit;
 }
 
 .status-bar {
@@ -445,6 +476,12 @@ body.theme-kontak {
   transform: translateY(3px);
   border-bottom-width: 2px;
   filter: brightness(1.1);
+}
+
+/* helper to remove underline/color for mail links */
+.no-decoration {
+  text-decoration: none;
+  color: inherit;
 }
 
 footer {
